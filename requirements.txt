@@ -1,0 +1,11 @@
+# Part 1: Ollama Python client
+# Lets you talk to locally-running Ollama models from Python
+ollama
+
+# Part 2: MCP (Model Context Protocol)
+# The official MCP Python SDK - used for both server and client
+mcp
+
+# FastMCP: a higher-level wrapper around the MCP SDK
+# Makes building MCP servers much simpler (less boilerplate)
+fastmcp
